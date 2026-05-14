@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD- Usuarios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>CRUD</h1>
+
+        <input type="text" id="nome" placeholder="Nome">
+        <input type="number" id="idade" placeholder="Idade">
+        <div>
+            <button id="salvar">Salvar</button>
+        </div>
+        
+
+        <p id="mensagem"></p>
+
+        <select id="filtrarTipo">
+            <option value="nome">Buscar por nome</option>
+            <option value="idade">Buscar por idade</option>
+        </select>
+
+        <input type="text" id="campoBusca" placeholder="Digite sua busca">
+
+        <div>
+        <button id="btnAZ">A-Z</button>
+        </div>
+
+        <div>
+            
+        <button id="btnRecente">Mais recente</button>
+        <button id="btnAntigo">Mais antigo</button>
+
+        </div>
+        
+
+        <ul id="lista"></ul>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="scritp.js"></script>
+</body>
+</html>
